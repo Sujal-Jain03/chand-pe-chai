@@ -1,0 +1,6 @@
+Cosmothon_2026_Dataset/
+output/calibrated/
+output/stacked/
+*.fits
+*.fit
+__pycache__/
